@@ -1,0 +1,8 @@
+# command: python -m pytest -o addopts= -q
+# exit code: 0
+# python: 3.11.9
+# env: PYTHONIOENCODING/PYTHONUTF8 unset
+# run at: 2026-12-11 14:53:47
+# note: 本机绝对路径已替换为 <path>，其余内容原样
+..................................                                       [100%]
+34 passed in 3.43s

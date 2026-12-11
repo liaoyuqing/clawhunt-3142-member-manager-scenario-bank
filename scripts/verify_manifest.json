@@ -1,0 +1,141 @@
+{
+  "files": {
+    ".gitignore": {
+      "bytes": 47,
+      "sha256": "c0753aed3fac1d0ee16477950ddd87ba16298c746e8bd0a55bbeae254f0eb8c8"
+    },
+    "README.md": {
+      "bytes": 11066,
+      "sha256": "3bc3858058bbf98cd9224f7328176f58324fb4f48c6dff821f06425eded295d3"
+    },
+    "docs/fictional-roster.md": {
+      "bytes": 3381,
+      "sha256": "b547629c8c56ff15fc6c361ea5ed25523a3a59ee8bf9c10b8625738d6eb52d2c"
+    },
+    "pytest.ini": {
+      "bytes": 40,
+      "sha256": "efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba"
+    },
+    "question-bank.csv": {
+      "bytes": 36354,
+      "sha256": "8279f8b054a6262ccc38d9254dbb4179a4475a7bf84729fd7546812e2a61caa1"
+    },
+    "question-bank.json": {
+      "bytes": 65664,
+      "sha256": "b106e7cfab4cbb0ff6adcf0f6122e1b2564a2b019892c8687345fcff16dd1856"
+    },
+    "rubrics/S1-first-visit.md": {
+      "bytes": 2728,
+      "sha256": "34558aca388cba71780cc52dca7d6b5c94d88552c63ddc90eebd86b38c643e8c"
+    },
+    "rubrics/S2-renewal.md": {
+      "bytes": 2584,
+      "sha256": "2952d2c9fbed3e49154d0b5b5299618dfb60179580c37af67237ab9eae572e3a"
+    },
+    "rubrics/S3-sensitive.md": {
+      "bytes": 2635,
+      "sha256": "2ec0f9b2a32e52f250ffcd8fe55e8adc4060c3bae2bb377848daef9828ae40fe"
+    },
+    "rubrics/S4-referral.md": {
+      "bytes": 2401,
+      "sha256": "6341752b9323d9a60802dbb5f70ae5240b4cc48957faa86b93e03c50e35ada41"
+    },
+    "rubrics/S5-complaint.md": {
+      "bytes": 2446,
+      "sha256": "dd4b9c46974b021822e56974c5bf5e95c5f101a568eef79289e4208340b288c5"
+    },
+    "rubrics/S6-endorsement.md": {
+      "bytes": 2515,
+      "sha256": "ecc3c3eadff59c8613f9362b8287fac498045ae46087419b3e10bedee71cbcfc"
+    },
+    "scripts/build_bank.py": {
+      "bytes": 9812,
+      "sha256": "750a128103379cce494a23fa39965fbc3f371ecb96c61bfe55d9686a5d74c958"
+    },
+    "scripts/check_bank.py": {
+      "bytes": 12336,
+      "sha256": "a972ac57ddee9dd2d19debccffe490bae4c94882786a53e7fb5d9049323aca18"
+    },
+    "scripts/check_content_safety.py": {
+      "bytes": 3036,
+      "sha256": "e426fd869b784b729a16e0c30f83c8dbae82bb627a082c8040abab7ffb4cd275"
+    },
+    "scripts/check_fiction.py": {
+      "bytes": 6930,
+      "sha256": "5a6d05ddde5b4f38b722d8b8b5f71fc74a60f10479ee3875b21e86f054e063db"
+    },
+    "scripts/fetch_and_verify.py": {
+      "bytes": 6219,
+      "sha256": "2dd0dfdc007b29e3890f4a23dd593f557433ec4c464ff9631563f505110b914e"
+    },
+    "scripts/make_manifest.py": {
+      "bytes": 2553,
+      "sha256": "a79d28deba7388254d3dabcd1ee2ebe3dd708ae16f8300b3ca670a04280a27ce"
+    },
+    "src/bank_data.py": {
+      "bytes": 1043,
+      "sha256": "d4bb8e4abfd2ccd7ede2ca74b205d2c1588dda2087874fc1b3195a3b36410d5e"
+    },
+    "src/data/questions.json": {
+      "bytes": 61773,
+      "sha256": "3d128163cd67d44a95c6741da98fd7daf1913bf2cbaeef630c4c417c330d43d8"
+    },
+    "src/data/roster.json": {
+      "bytes": 6819,
+      "sha256": "8dc10d50f7479ecf0146ec9ddb954a2c2069332ed6b41beb655d236c2f4b6377"
+    },
+    "src/data/rubrics.json": {
+      "bytes": 12329,
+      "sha256": "a8b2c4d6eab1af6e28d945e0c33c96abed48fdef80ff3f20c18a9a069ea9b7d3"
+    },
+    "src/data/scenarios.json": {
+      "bytes": 2322,
+      "sha256": "fec85087cb06913b0d1b95012a8566b65f536acd3fae5d2135ae376f4a18851b"
+    },
+    "tests/_proc.py": {
+      "bytes": 1513,
+      "sha256": "5d29f55e6775b6288d555d1236068b5da243aa66584915ce2b1eaff52884452f"
+    },
+    "tests/conftest.py": {
+      "bytes": 224,
+      "sha256": "626c7f9d205a328682ec39c173c83de88f73f34f7ee2f8fdee8344d1c1b66a66"
+    },
+    "tests/test_bank_structure.py": {
+      "bytes": 5624,
+      "sha256": "d7719b8ca9d18d8306b4d9bd04746b8331b9b91be1ca37c98b20799f3cb2417a"
+    },
+    "tests/test_build.py": {
+      "bytes": 922,
+      "sha256": "90ae109facb1a6f103f77d380ceab872768c46083799d1aa9b0f58ec657996a3"
+    },
+    "tests/test_content_safety.py": {
+      "bytes": 391,
+      "sha256": "4aba3326bc2af7c6b12e7b6252fbc5eb3cd9cdb9583bdbe28693406340beae5e"
+    },
+    "tests/test_dialogue_rounds.py": {
+      "bytes": 2261,
+      "sha256": "bd37c705bb96248aa66a328c08089340b948c24ef9258a08d31158773a4b8f08"
+    },
+    "tests/test_encoding.py": {
+      "bytes": 1396,
+      "sha256": "3a4a8db12f5c7b341c1dffc5c7fe18030137700605da7fb8ac30019ecfbd2425"
+    },
+    "tests/test_fiction.py": {
+      "bytes": 2894,
+      "sha256": "e444b9f05103dfc6e8003d70ff063d84f7a251f147e4c39747e24ef28318fcab"
+    },
+    "tests/test_scripts.py": {
+      "bytes": 1055,
+      "sha256": "99704ed008417453b7a2a175f8eb7bf0f44e53e8b28b6483de64d20593f02e32"
+    },
+    "tests/test_verify_manifest.py": {
+      "bytes": 3025,
+      "sha256": "4e9e8254ab664293d4272e51f8488dc7dead2f825209829d8223c280cb016c82"
+    }
+  },
+  "generated_by": "scripts/make_manifest.py",
+  "hash": "sha256",
+  "schema": "member-manager-scenario-bank-manifest/1.0",
+  "total_bytes": 276338,
+  "total_files": 33
+}

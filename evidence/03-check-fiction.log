@@ -1,0 +1,42 @@
+# command: python scripts/check_fiction.py
+# exit code: 0
+# python: 3.11.9
+# env: PYTHONIOENCODING/PYTHONUTF8 unset
+# run at: 2026-12-11 14:53:40
+# note: 本机绝对路径已替换为 <path>，其余内容原样
+MODE full n=30
+SCAN Q01 scenario=S1 companies=星澜科技 persons=高维/陈砚 ok
+SCAN Q02 scenario=S1 companies=星澜科技/栖汇会员空间 persons=高维/陈砚 ok
+SCAN Q03 scenario=S1 companies=星澜科技 persons=高维/陈砚 ok
+SCAN Q04 scenario=S1 companies=星澜科技 persons=高维/陈砚 ok
+SCAN Q05 scenario=S1 companies=星澜科技 persons=高维/陈砚 ok
+SCAN Q06 scenario=S2 companies=木石数据 persons=沈聿/苏霖 ok
+SCAN Q07 scenario=S2 companies=木石数据 persons=沈聿/苏霖 ok
+SCAN Q08 scenario=S2 companies=木石数据 persons=沈聿/苏霖 ok
+SCAN Q09 scenario=S2 companies=木石数据 persons=沈聿/苏霖 ok
+SCAN Q10 scenario=S2 companies=木石数据 persons=沈聿/苏霖 ok
+SCAN Q11 scenario=S3 companies=澄屿智能 persons=贺兰/周予安 ok
+SCAN Q12 scenario=S3 companies=澄屿智能 persons=贺兰/周予安 ok
+SCAN Q13 scenario=S3 companies=澄屿智能 persons=周予安/温岭 ok
+SCAN Q14 scenario=S3 companies=澄屿智能 persons=贺兰/周予安 ok
+SCAN Q15 scenario=S3 companies=澄屿智能 persons=贺兰/周予安 ok
+SCAN Q16 scenario=S4 companies=千帆供应链/汇川精工 persons=罗绮/许南 ok
+SCAN Q17 scenario=S4 companies=千帆供应链/汇川精工 persons=罗绮/许南/顾承 ok
+SCAN Q18 scenario=S4 companies=千帆供应链/汇川精工 persons=罗绮/许南/顾承 ok
+SCAN Q19 scenario=S4 companies=千帆供应链/汇川精工 persons=罗绮/许南 ok
+SCAN Q20 scenario=S4 companies=千帆供应链/汇川精工 persons=罗绮/许南 ok
+SCAN Q21 scenario=S5 companies=恒苍置业 persons=崔明远/叶青 ok
+SCAN Q22 scenario=S5 companies=恒苍置业 persons=叶青/简宁 ok
+SCAN Q23 scenario=S5 companies=恒苍置业 persons=崔明远/叶青 ok
+SCAN Q24 scenario=S5 companies=恒苍置业 persons=叶青/简宁 ok
+SCAN Q25 scenario=S5 companies=恒苍置业 persons=崔明远/叶青 ok
+SCAN Q26 scenario=S6 companies=远岫能源 persons=邵川/孟凡 ok
+SCAN Q27 scenario=S6 companies=远岫能源 persons=邵川/孟凡 ok
+SCAN Q28 scenario=S6 companies=远岫能源 persons=邵川/孟凡 ok
+SCAN Q29 scenario=S6 companies=远岫能源 persons=邵川/孟凡 ok
+SCAN Q30 scenario=S6 companies=远岫能源 persons=邵川/孟凡 ok
+SCANNED questions=30
+BLACKLIST checked=38 hits=0
+COVERAGE undeclared=0
+LEGAL_FORMS undeclared=0
+RESULT: PASS scanned=30 outside_whitelist=0 hits=0

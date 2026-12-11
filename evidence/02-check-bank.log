@@ -1,0 +1,14 @@
+# command: python scripts/check_bank.py
+# exit code: 0
+# python: 3.11.9
+# env: PYTHONIOENCODING/PYTHONUTF8 unset
+# run at: 2026-12-11 14:53:40
+# note: 本机绝对路径已替换为 <path>，其余内容原样
+AC1 TOTAL questions=30 expected=30
+AC1 SCENARIOS S1=5 S2=5 S3=5 S4=5 S5=5 S6=5
+AC2 FIELDS ok=30/30 difficulties=基础/挑战/进阶 dimensions_used=6
+AC2 ANSWER legal=30/30 types=judge=6 multi=6 single=18
+AC2 ROUNDS ok=30/30 min=3 max=5
+AC2 CSV_JSON_EQUAL 30/30
+AC3 RUBRICS files=6 dims=4 levels=5 weights=100
+RESULT: PASS questions=30 scenarios=6 per_scene=5 fields_ok=30 csv_json_equal=1 rubrics=6 rubrics_dims=4 rubrics_levels=5 rounds_ok=30 rounds_min=3 rounds_max=5 types=single=18 multi=6 judge=6

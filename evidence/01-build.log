@@ -1,0 +1,16 @@
+# command: python scripts/build_bank.py
+# exit code: 0
+# python: 3.11.9
+# env: PYTHONIOENCODING/PYTHONUTF8 unset
+# run at: 2026-12-11 14:53:40
+# note: 本机绝对路径已替换为 <path>，其余内容原样
+BUILD questions=30 csv_rows=30 json_questions=30 scenarios=6
+BUILD scenario=S1 name=首次到访 questions=5
+BUILD scenario=S2 name=续约犹豫 questions=5
+BUILD scenario=S3 name=敏感需求 questions=5
+BUILD scenario=S4 name=对接引荐 questions=5
+BUILD scenario=S5 name=投诉处理 questions=5
+BUILD scenario=S6 name=背书边界 questions=5
+BUILD rubrics=6 files=S1-first-visit.md,S2-renewal.md,S3-sensitive.md,S4-referral.md,S5-complaint.md,S6-endorsement.md
+BUILD csv_bytes=36354 json_bytes=65664
+BUILD OK

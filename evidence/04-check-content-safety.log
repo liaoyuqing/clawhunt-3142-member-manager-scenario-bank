@@ -1,0 +1,8 @@
+# command: python scripts/check_content_safety.py
+# exit code: 0
+# python: 3.11.9
+# env: PYTHONIOENCODING/PYTHONUTF8 unset
+# run at: 2026-12-11 14:53:40
+# note: 本机绝对路径已替换为 <path>，其余内容原样
+CSAFE files=37 hits=0
+RESULT: PASS files=37 hits=0
